@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event</title>
+    <style>
+        ul{
+            display: flex;
+            list-style: none;
+            gap: 5px;
+        }
+        
+        ul li{padding: 20px; border: 1px solid #000;}
+            
+        #result{
+            height: 300px;
+            border: 1px solid red;
+        }
+    </style>
+</head>
+<body>
+    <!-- <ul>
+        <li><a href="#" onclick="alert('green 버튼을 눌렀습니다.')">green</a></li>
+        <li><a href="#" onclick="alert('orange 버튼을 눌렀습니다.')">orange</a></li>
+        <li><button onclick="alert('purple 버튼을 눌렀습니다.')">purple</button></a></li>
+    </ul> -->
+    <ul>
+        <li><a href="#" onclick="changeBg('green')">green</a></li>
+        <li><a href="#" onclick="changeBg('orange')">orange</a></li>
+        <li><button onclick="changeBg('purple')">purple</button></a></li>
+    </ul>
+    <div id="result">
+        
+    </div>
+    <script>
+        function changeBg(color){
+            let result = document.querySelector("#result"); // 매소드(action이 정의 되어 있는 함수)
+            result.style.backgroundColor = color; //프로퍼티(상태 정의 되어 있는 값값)
+        }
+    </script>
+</body>
+</html>
